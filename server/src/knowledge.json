@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:20:03.243Z",
+  "generatedAt": "2026-12-20T09:30:33.864Z",
   "featuredRepos": [
     "hyprfm",
     "ocr-visualization-",
@@ -57,12 +57,12 @@
           "href": "https://trendshift.io/repositories/182310"
         }
       ],
-      "stars": 401,
+      "stars": 400,
       "forks": 35,
       "facts": [
         {
           "label": "Stars",
-          "value": "401"
+          "value": "400"
         },
         {
           "label": "Trending",
