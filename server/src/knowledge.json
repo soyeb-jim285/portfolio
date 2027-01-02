@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:16:32.315Z",
+  "generatedAt": "2027-01-02T10:31:08.519Z",
   "featuredRepos": [
     "hyprfm",
     "ocr-visualization-",
@@ -57,12 +57,12 @@
           "href": "https://trendshift.io/repositories/182310"
         }
       ],
-      "stars": 401,
+      "stars": 402,
       "forks": 36,
       "facts": [
         {
           "label": "Stars",
-          "value": "401"
+          "value": "402"
         },
         {
           "label": "Trending",
@@ -77,8 +77,8 @@
           "value": "C++ and QML"
         }
       ],
-      "contributors": 23,
-      "outsideContributors": 22
+      "contributors": 24,
+      "outsideContributors": 23
     },
     {
       "slug": "neural-network-x-ray",
